@@ -103,3 +103,5 @@ streamlit run app/app.py
 * Landrum et al. *ClinVar.* Nucleic Acids Research.
 
 AlphaMissense predictions are © Google DeepMind, CC BY-NC-SA 4.0 (non-commercial). ClinVar is public domain. ESM-2 weights are MIT-licensed.
+
+<!-- last-updated: 2026-12-31 00:28:59 -->
